@@ -17,8 +17,8 @@ Helpdesk ticket cleaning (NLP), a public API client with fallback, and written A
 
 ## Setup
 ```bash
-git clone <your-repo-url>
-cd <repo-folder>
+git clone https://github.com/Narankhadka/ai-intern-assignment.git
+cd ai-intern-assignment
 python -m venv venv
 source venv/bin/activate        # Windows: venv\Scripts\activate
 pip install -r requirements.txt
